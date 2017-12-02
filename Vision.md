@@ -1,4 +1,5 @@
 # Vision Data-sets and Resources
+This page contain links to various bag files and other data related to the vision part.
 
 ## ZED Stereo Camera SLAM:
 * **zed_test_0:** 
