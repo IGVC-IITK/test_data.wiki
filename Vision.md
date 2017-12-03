@@ -1,5 +1,8 @@
 # Vision Data-sets and Resources
 This page contain links to various bag files and other data related to the vision part.
+## Genius Calibration Data:
+* **genius_cam_calibration_data:**<br>
+This folder contains calibration data of genius wide angle camera. This is present in the code of this repository.
 
 ## ZED Stereo Camera SLAM:
 * **Zed_Test:**<br>
